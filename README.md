@@ -14,3 +14,8 @@ Here are some ideas to get you started:
 - 😄 Pronouns: ...
 - ⚡ Fun fact: ...
 -->
+
+- 🌱 I’m currently learning reasoning in LLM.
+- 👯 I’m looking to collaborate on Application of LLM/MLLM or research.
+- 📫 How to reach me: scuuy05@gamil.com
+- 😄 Pronouns: Enjoy everything and everytime in life!
