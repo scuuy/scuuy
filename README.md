@@ -17,5 +17,5 @@ Here are some ideas to get you started:
 
 - 🌱 I’m currently learning reasoning in LLM.
 - 👯 I’m looking to collaborate on Application of LLM/MLLM or research.
-- 📫 How to reach me: scuuy05@gamil.com
+- 📫 How to reach me: scuuy05@gmail.com
 - 😄 Pronouns: Enjoy everything and everytime in life!
