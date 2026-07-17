@@ -15,7 +15,7 @@ Here are some ideas to get you started:
 - ⚡ Fun fact: ...
 -->
 
-- 🌱 I’m currently learning reasoning in LLM.
-- 👯 I’m looking to collaborate on Application of LLM/MLLM or research.
+- 🌱 Currently research on the post-training of General Agent.
+- 👯 I’m looking to collaborate on Agent related research or Application.
 - 📫 How to reach me: scuuy05@gmail.com
-- 😄 Pronouns: Enjoy everything and everytime in life!
+- 😄 Pronouns: Just enjoy everything.
